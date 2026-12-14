@@ -121,7 +121,9 @@
 
   <a href="https://www.linkedin.com/in/wathsarani-ravindika">
     <img src="https://img.shields.io/badge/LinkedIn-526B50?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://komarev.com/ghpvc/?username=ravindika11-cmyk&label=Profile%20Views&color=526B50&style=flat" alt="Profile Views" />
   </a>
+  
 
 </div>
 
