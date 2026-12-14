@@ -1,0 +1,40 @@
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate aesthetic contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ravindika11-cmyk
+          outputs: |
+            dist/github-snake.svg?color_snake=%23D6A5AE&color_dots=%2326382D,%23526B50,%2374986B,%23A8B99A,%23E8DFCA
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish snake animation
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
