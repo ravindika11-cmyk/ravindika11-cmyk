@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./banner.png" alt="Cozy Pixel Art Developer" width="100%" />
+</div>
 <div align="center">
 
 # 🌿 Hi, I'm Wathsarani Ravindika
