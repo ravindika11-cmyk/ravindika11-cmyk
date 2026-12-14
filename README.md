@@ -100,6 +100,25 @@ A desktop application designed to support TukTuk service management.
 
 ---
 
+<div align="center">
+  <img src="./divider-small.png" width="70%" alt="" />
+</div>
+
+## 🌱 My Coding Journey
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ravindika11-cmyk&show_icons=true&hide_border=false&bg_color=0d1117&title_color=A8B99A&text_color=E8DFCA&icon_color=D6A5AE&border_color=526B50" width="48%" alt="GitHub Statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravindika11-cmyk&layout=compact&bg_color=0d1117&title_color=A8B99A&text_color=E8DFCA&border_color=526B50" width="40%" alt="Most Used Languages" />
+
+</div>
+
+<div align="center">
+  <img src="./divider-small.png" width="70%" alt="" />
+</div>
+
+
 ## 💌 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-526B50?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wathsarani-ravindika)
