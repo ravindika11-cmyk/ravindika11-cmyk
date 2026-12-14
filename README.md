@@ -18,6 +18,7 @@
 ---
 
 ## 🌿 A Little About Me
+<img align="right" src="./coding-girl.gif" width="280" alt="Cozy coding girl" />
 
 - Computer Science undergraduate at NSBM Green University
 - Aspiring Cloud & DevOps Engineer
@@ -27,6 +28,7 @@
 - Based in Sri Lanka
 
 ---
+<br clear="all" />
 
 ## 🪴 My Developer Toolkit
 
