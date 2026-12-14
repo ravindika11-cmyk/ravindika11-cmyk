@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./banner.png" width="80%" alt="Cozy Pixel Art Coding Room" />
+  <img src="./banner.png" width="85%" alt="Cozy Pixel Art Coding Room" />
 
   <h1>🌿 Hi, I'm Wathsarani Ravindika</h1>
 
