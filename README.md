@@ -85,28 +85,6 @@
   <img src="./divider-small.png" width="65%" alt="" />
 </div>
 
-## 🍃 Things I've Built
-
-### AI Freelancing Platform
-
-A database-driven web application connecting clients and freelancers, developed collaboratively as a university group project.
-
-**Tech Stack:** Python · Flask · SQL Server · HTML · CSS · JavaScript
-
-[Explore Repository →](https://github.com/ravindika11-cmyk/ai-freelancing-platform)
-
-### Smart TukTuk System
-
-A desktop application designed to support tuk-tuk service management, developed using C# and Windows Forms as a university group project.
-
-**Tech Stack:** C# · .NET · Windows Forms
-
-[Explore Repository →](https://github.com/ravindika11-cmyk/Smart-TukTuk-System-Team)
-
-<div align="center">
-  <img src="./divider-small.png" width="65%" alt="" />
-</div>
-
 ## 🌱 My Coding Journey
 
 <div align="center">
