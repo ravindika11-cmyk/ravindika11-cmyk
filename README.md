@@ -118,6 +118,19 @@ A desktop application designed to support TukTuk service management.
   <img src="./divider-small.png" width="70%" alt="" />
 </div>
 
+## 🐍 My Contribution Garden
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ravindika11-cmyk/ravindika11-cmyk/output/github-snake.svg" width="100%" alt="Contribution snake animation" />
+
+  <p><i>Growing my little garden, one commit at a time.</i></p>
+
+</div>
+
+<div align="center">
+  <img src="./divider-small.png" width="70%" alt="" />
+</div>
 
 ## 💌 Let's Connect
 
