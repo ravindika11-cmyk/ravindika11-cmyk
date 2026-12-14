@@ -68,14 +68,21 @@
 
 ## 🌱 Currently Growing In
 
-![Learning](https://skillicons.dev/icons?i=aws,linux,docker)
+
+## 🌱 Currently Growing In
+
+![AWS](https://img.shields.io/badge/AWS-526B50?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-A8B99A?style=for-the-badge&logo=linux&logoColor=24382D)
+![Docker](https://img.shields.io/badge/Docker-D6A5AE?style=for-the-badge&logo=docker&logoColor=24382D)
+![Networking](https://img.shields.io/badge/Networking-E8DFCA?style=for-the-badge)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-C99C7C?style=for-the-badge&logo=githubactions&logoColor=24382D)
 
 - Cloud Computing & AWS
 - Linux and Networking
 - Docker and Containerization
 - CI/CD Pipelines
 - DevOps Fundamentals
-
+- 
 <div align="center">
   <img src="./divider-small.png" width="70%" alt="" />
 </div>
