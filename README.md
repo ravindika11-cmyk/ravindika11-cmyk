@@ -15,7 +15,9 @@
 
 </div>
 
----
+<div align="center">
+  <img src="./divider.png" width="85%" alt="" />
+</div>
 
 ## 🌿 A Little About Me
 <img align="right" src="./coding-girl.gif" width="280" alt="Cozy coding girl" />
@@ -27,7 +29,9 @@
 - Passionate about learning through practical projects
 - Based in Sri Lanka
 
----
+<div align="center">
+  <img src="./divider.png" width="85%" alt="" />
+</div>
 <br clear="all" />
 
 ## 🪴 My Developer Toolkit
@@ -44,7 +48,9 @@
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)
 
----
+<div align="center">
+  <img src="./divider.png" width="85%" alt="" />
+</div>
 
 ## 🌱 Currently Growing In
 
@@ -56,7 +62,9 @@
 - CI/CD Pipelines
 - DevOps Fundamentals
 
----
+<div align="center">
+  <img src="./divider.png" width="85%" alt="" />
+</div>
 
 ## 🍃 Things I've Built
 
