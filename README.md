@@ -125,7 +125,7 @@ A desktop application designed to support tuk-tuk service management, developed 
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/ravindika11-cmyk/ravindika11-cmyk/output/github-contribution-grid-snake.svg" width="95%" alt="Contribution Snake Animation"/>
+  <img src="https://raw.githubusercontent.com/ravindika11-cmyk/ravindika11-cmyk/output/github-snake.svg" width="95%" alt="Contribution Snake Animation"/>
 
   <p><i>Growing my little garden, one commit at a time.</i></p>
 
