@@ -16,7 +16,7 @@
 </div>
 
 <div align="center">
-  <img src="./divider.png" width="85%" alt="" />
+  <img src="./divider-small.png" width="70%" alt="" />
 </div>
 
 ## 🌿 A Little About Me
@@ -30,7 +30,7 @@
 - Based in Sri Lanka
 
 <div align="center">
-  <img src="./divider.png" width="85%" alt="" />
+  <img src="./divider-small.png" width="70%" alt="" />
 </div>
 <br clear="all" />
 
@@ -49,7 +49,7 @@
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)
 
 <div align="center">
-  <img src="./divider.png" width="85%" alt="" />
+  <img src="./divider-small.png" width="70%" alt="" />
 </div>
 
 ## 🌱 Currently Growing In
@@ -63,7 +63,7 @@
 - DevOps Fundamentals
 
 <div align="center">
-  <img src="./divider.png" width="85%" alt="" />
+  <img src="./divider-small.png" width="70%" alt="" />
 </div>
 
 ## 🍃 Things I've Built
