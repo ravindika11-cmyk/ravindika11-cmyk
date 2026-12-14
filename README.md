@@ -38,11 +38,6 @@
 
 ### Programming & Web Development
 
-
-## 🪴 My Developer Toolkit
-
-### Programming & Web Development
-
 ![Python](https://img.shields.io/badge/Python-526B50?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-A8B99A?style=for-the-badge&logoColor=24382D)
 ![JavaScript](https://img.shields.io/badge/JavaScript-E8DFCA?style=for-the-badge&logo=javascript&logoColor=24382D)
