@@ -38,15 +38,29 @@
 
 ### Programming & Web Development
 
-![Skills](https://skillicons.dev/icons?i=python,cs,html,css,js)
+
+## 🪴 My Developer Toolkit
+
+### Programming & Web Development
+
+![Python](https://img.shields.io/badge/Python-526B50?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-A8B99A?style=for-the-badge&logoColor=24382D)
+![JavaScript](https://img.shields.io/badge/JavaScript-E8DFCA?style=for-the-badge&logo=javascript&logoColor=24382D)
+![HTML5](https://img.shields.io/badge/HTML5-C99C7C?style=for-the-badge&logo=html5&logoColor=24382D)
+![CSS3](https://img.shields.io/badge/CSS3-D6A5AE?style=for-the-badge&logo=css&logoColor=24382D)
 
 ### Databases
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-526B50?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-A8B99A?style=for-the-badge&logo=mysql&logoColor=24382D)
 
 ### Development Tools
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)
+![Git](https://img.shields.io/badge/Git-C99C7C?style=for-the-badge&logo=git&logoColor=24382D)
+![GitHub](https://img.shields.io/badge/GitHub-526B50?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-A8B99A?style=for-the-badge)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-D6A5AE?style=for-the-badge)
+
 
 <div align="center">
   <img src="./divider-small.png" width="70%" alt="" />
